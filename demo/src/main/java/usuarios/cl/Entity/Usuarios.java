@@ -7,6 +7,9 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+
+//http://localhost:8080/api/usuarios/listar
+
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
