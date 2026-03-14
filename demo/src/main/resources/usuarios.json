@@ -1,0 +1,62 @@
+[
+  {
+    "idUsuario": "USR-001",
+    "Nombre": "Carlos",
+    "Apellido": "Mendoza",
+    "Email": "carlos.m@example.com",
+    "contrasena": "$2a$10$e0MYzXy...",
+    "fecha_nacimiento": "1992-05-15",
+    "Tipo_usuario": "CLIENTE",
+    "telefono": "+56912345678",
+    "direccion": "Av. Siempreviva 123",
+    "imagen": null
+  },
+  {
+    "idUsuario": "USR-002",
+    "Nombre": "Ana",
+    "Apellido": "Rojas",
+    "Email": "ana.rojas@example.com",
+    "contrasena": "pass_secure_456",
+    "fecha_nacimiento": "1988-10-20",
+    "Tipo_usuario": "ADMIN",
+    "telefono": "+56987654321",
+    "direccion": "Calle Los Olivos 456",
+    "imagen": null
+  },
+  {
+    "idUsuario": "USR-003",
+    "Nombre": "Roberto",
+    "Apellido": "Gómez",
+    "Email": "robert.g@example.com",
+    "contrasena": "rober_pass_99",
+    "fecha_nacimiento": "1995-02-28",
+    "Tipo_usuario": "CLIENTE",
+    "telefono": "+56955544433",
+    "direccion": "Pasaje Central 789",
+    "imagen": null
+  },
+  {
+    "idUsuario": "USR-004",
+    "Nombre": "Lucía",
+    "Apellido": "Fernández",
+    "Email": "lucia.f@example.com",
+    "contrasena": "strong_pass_2024",
+    "fecha_nacimiento": "2000-12-05",
+    "Tipo_usuario": "VIP",
+    "telefono": "+56911122233",
+    "direccion": "Diagonal Norte 1010",
+    "imagen": null
+  },
+  {
+    "idUsuario": "USR-005",
+    "Nombre": "Javier",
+    "Apellido": "Soto",
+    "Email": "jsoto@example.com",
+    "contrasena": "javier_soto_dev",
+    "fecha_nacimiento": "1985-07-12",
+    "Tipo_usuario": "CLIENTE",
+    "telefono": "+56999887766",
+    "direccion": "Camino Real 55",
+    "imagen": null
+  }
+]
